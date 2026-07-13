@@ -1,0 +1,4 @@
+sudo-confirm
+sudo-dialog-bin
+sudo-dialog/target/
+*.log
